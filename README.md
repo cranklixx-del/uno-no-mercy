@@ -1,18 +1,19 @@
-# UNO NO MERCY
+﻿# UNO NO MERCY – App
 
-Eigenständige native Spielzettel-App für iOS, iPadOS und Android. Entwickelt mit Expo und React Native. Das Kartenspiel wird weiterhin mit echten Karten gespielt; die App verwaltet Spieler, Punkte und Verlauf.
+Eigenständige React-Native-/Expo-App als digitaler Spielzettel für UNO Show 'em No Mercy. Das Kartenspiel wird weiterhin mit echten Karten gespielt.
 
 ## Funktionen
-- 2 bis 6 Spieler
-- Spielernamen bearbeiten
-- Kartenpunkte pro Hand eintragen
-- Automatische Wertung nach dem Punkte-Modus (bis 1.000 Punkte)
-- 250 Bonuspunkte pro während der Hand eliminiertem Spieler
-- Gnadenregel-Status (25+ Karten) erfassen
-- Rangliste und Handverlauf
-- Letzte Hand rückgängig machen
-- Spielstände lokal automatisch speichern
-- Regeln direkt in der App
+- 2 bis 6 Spieler, Namen und Spielerfarben
+- Automatische Rangliste und Fortschrittsanzeige zum frei wählbaren Punkte-Ziel
+- Wertungsassistent pro Hand mit Zahlenpunkten, farbigen Aktionskarten (20) und schwarzen Joker-Aktionskarten (50)
+- Automatische Gnadenregel-Erkennung ab 25 Karten
+- 250-Punkte-Eliminierungsbonus, individuell dem verursachenden Spieler zugeordnet
+- Beide Spielausgänge: alle Karten abgelegt oder letzter Spieler übrig
+- Punkte-Vorschau vor dem Speichern
+- Detaillierter Spielverlauf, Hand erneut bearbeiten und Wertung rückgängig machen
+- Mehrere Partien archivieren, wieder laden und neue Partien anlegen
+- Statistik, Regeln und Spielstand teilen
+- Automatisches lokales Speichern
 
 ## Start
 ```powershell
@@ -20,15 +21,16 @@ npm install
 npx expo start
 ```
 
-## Prüfung
+## Tests
 ```powershell
 npm run typecheck
-npx expo-doctor
 npm run export
 ```
 
-## App-IDs
+## App-Kennung
 - iOS: `de.cranklixx.unonomercy`
 - Android: `de.cranklixx.unonomercy`
+- Expo-Projekt: `@cranklix/uno-no-mercy`
 
-Das EAS-Projekt muss separat initialisiert werden; UNO ZERO und UNO NO MERCY bleiben getrennte Apps.
+## Hinweis
+Spielstände werden lokal auf dem Gerät gespeichert. Für Gerätewechsel bitte den geteilten Spielstand sichern. UNO und UNO Show 'em No Mercy sind Marken von Mattel; diese App ist ein inoffizieller Begleiter.
