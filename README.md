@@ -17,6 +17,11 @@ Eigenständige React-Native-/Expo-App als digitaler Spielzettel für UNO Show 'e
 - Schnelle Punkteeingabe über Plus/Minus-Stepper und Zahlenkarten-Tasten
 - Responsive, zentrierte Darstellung für breite Tablet- und iPad-Bildschirme
 - Kompakte, touchfreundliche Eingabe mit Zwei-Spalten-Layout auf schmalen Displays
+- Separater Tischmodus mit großem Live-Scoreboard und farbigen Spielerfeldern
+- Spielerfarben individuell auswählbar und Namen bleiben bei neuen Partien erhalten
+- Schnellzugriff für +20-Aktionskarten und +50-Joker
+- Erweiterte Spieler-Performance mit Siegen und Eliminierungsstatistik
+- Backup exportieren, teilen und aus JSON wiederherstellen
 
 ## Start
 ```powershell
