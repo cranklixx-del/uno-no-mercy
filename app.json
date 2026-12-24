@@ -3,7 +3,7 @@
                  "name":  "UNO NO MERCY",
                  "slug":  "uno-no-mercy",
                  "scheme":  "unonomercy",
-                 "version":  "1.1.0",
+                 "version":  "1.2.0",
                  "orientation":  "default",
                  "icon":  "./assets/icon.png",
                  "userInterfaceStyle":  "dark",
@@ -11,14 +11,14 @@
                  "ios":  {
                              "supportsTablet":  true,
                              "bundleIdentifier":  "de.cranklixx.unonomercy",
-                             "buildNumber":  "2",
+                             "buildNumber":  "3",
                              "infoPlist":  {
                                                "ITSAppUsesNonExemptEncryption":  false
                                            }
                          },
                  "android":  {
                                  "package":  "de.cranklixx.unonomercy",
-                                 "versionCode":  2,
+                                 "versionCode":  3,
                                  "adaptiveIcon":  {
                                                       "backgroundColor":  "#171920",
                                                       "foregroundImage":  "./assets/android-icon-foreground.png",
