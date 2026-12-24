@@ -1,0 +1,18 @@
+# EAS upload exclusions
+node_modules/
+.expo/
+dist/
+.git/
+.agents/
+.claude/
+skills-lock.json
+*.log
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+*.pem
