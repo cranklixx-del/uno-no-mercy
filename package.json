@@ -22,6 +22,7 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
+    "export:web": "expo export --platform web && node scripts/finalize-web.mjs",
     "export": "expo export --platform all"
   },
   "private": true

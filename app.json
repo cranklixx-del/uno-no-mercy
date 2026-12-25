@@ -7,7 +7,7 @@
     "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
-    "description": "Der digitale Spielzettel für UNO Show 'em No Mercy mit automatischer Punktewertung, Verlauf und Spielstand-Speicherung.",
+    "description": "Der digitale Spielzettel für UNO Show ’em No Mercy mit automatischer Punktewertung, Spielverlauf und lokaler Spielstand-Speicherung.",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "de.cranklixx.unonomercy",
