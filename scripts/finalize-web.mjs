@@ -13,5 +13,9 @@ if (!html.includes('name="theme-color"')) {
   html = html.replace('</head>', '    <meta name="theme-color" content="#080B12" />\n    <meta name="color-scheme" content="dark" />\n  </head>');
 }
 
+if (!html.includes('property="og:title"')) {
+  html = html.replace('</head>', '    <meta property="og:title" content="UNO NO MERCY – CRANKLIXX" />\n    <meta property="og:description" content="Punkte werten, Spieler verwalten und den Spielverlauf von UNO No Mercy verfolgen." />\n    <meta property="og:type" content="website" />\n    <link rel="canonical" href="https://cranklixx-del.github.io/uno-no-mercy/" />\n  </head>');
+}
+
 await writeFile(file, html, 'utf8');
 console.log('Web-Metadaten optimiert: Sprache de, Beschreibung und Theme-Farbe gesetzt.');

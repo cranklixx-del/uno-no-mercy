@@ -1,38 +1,41 @@
-{
-  "expo": {
-    "name": "UNO NO MERCY",
-    "slug": "uno-no-mercy",
-    "scheme": "unonomercy",
-    "version": "1.3.0",
-    "orientation": "default",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "dark",
-    "description": "Der digitale Spielzettel für UNO Show ’em No Mercy mit automatischer Punktewertung, Spielverlauf und lokaler Spielstand-Speicherung.",
-    "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "de.cranklixx.unonomercy",
-      "buildNumber": "4",
-      "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
-      }
-    },
-    "android": {
-      "package": "de.cranklixx.unonomercy",
-      "versionCode": 4,
-      "adaptiveIcon": {
-        "backgroundColor": "#171920",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
-    },
-    "owner": "cranklix",
-    "extra": {
-      "eas": {
-        "projectId": "51df85ed-029a-40ee-8015-f1d3f640d5e3"
-      }
-    },
-    "experiments": {
-      "baseUrl": "/uno-no-mercy"
-    }
-  }
+﻿{
+    "expo":  {
+                 "name":  "UNO NO MERCY",
+                 "slug":  "uno-no-mercy",
+                 "scheme":  "unonomercy",
+                 "version":  "1.3.0",
+                 "orientation":  "default",
+                 "icon":  "./assets/icon.png",
+                 "userInterfaceStyle":  "dark",
+                 "description":  "Der digitale Spielzettel für UNO Show ’em No Mercy mit automatischer Punktewertung, Spielverlauf und lokaler Spielstand-Speicherung.",
+                 "ios":  {
+                             "supportsTablet":  true,
+                             "bundleIdentifier":  "de.cranklixx.unonomercy",
+                             "buildNumber":  "4",
+                             "infoPlist":  {
+                                               "ITSAppUsesNonExemptEncryption":  false
+                                           }
+                         },
+                 "android":  {
+                                 "package":  "de.cranklixx.unonomercy",
+                                 "versionCode":  4,
+                                 "adaptiveIcon":  {
+                                                      "backgroundColor":  "#171920",
+                                                      "foregroundImage":  "./assets/android-icon-foreground.png",
+                                                      "monochromeImage":  "./assets/android-icon-monochrome.png"
+                                                  }
+                             },
+                 "owner":  "cranklix",
+                 "extra":  {
+                               "eas":  {
+                                           "projectId":  "51df85ed-029a-40ee-8015-f1d3f640d5e3"
+                                       }
+                           },
+                 "experiments":  {
+                                     "baseUrl":  "/uno-no-mercy"
+                                 },
+                 "web":  {
+                             "favicon":  "./assets/favicon.png"
+                         }
+             }
 }
